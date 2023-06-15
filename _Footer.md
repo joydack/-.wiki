@@ -1,1 +1,1 @@
-添加本人微信号：大幺壹（） 关注微信公众平台：富强之家（） 以及时获取各项更新。
+[Installation](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide) - [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet) - [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ) - [API Reference](http://onevcat.github.io/Kingfisher/)
